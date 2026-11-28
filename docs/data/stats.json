@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-11-27T15:00:16Z",
+ "generated": "2026-11-28T14:09:48Z",
  "categories": [
   "post",
   "chat",
@@ -52,31 +52,31 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1340,
-   "feed": 14165,
+   "system": 1346,
+   "feed": 14568,
    "reaction": 5,
    "chat": 77,
-   "post": 593,
+   "post": 614,
    "page": 31,
    "imported": 3,
-   "private": 29,
+   "private": 26,
    "comment": 12,
    "edit": 1
   },
   "system_parts": {
-   "ripening": 83,
+   "ripening": 82,
    "profiles": 83,
    "state": 289,
-   "reports": 62,
-   "control": 384,
-   "lists": 439
+   "reports": 65,
+   "control": 383,
+   "lists": 444
   },
   "counted_since_start": {
-   "system": 1698,
+   "system": 1708,
    "private": 95,
-   "post": 640,
+   "post": 661,
    "imported": 6900,
-   "feed": 14173,
+   "feed": 14576,
    "chat": 91,
    "comment": 14,
    "page": 46,
@@ -85,9 +85,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 11583,
-   "alt": 2513,
-   "unseenet": 577,
+   "dk": 11934,
+   "alt": 2563,
+   "unseenet": 598,
    "demo": 49,
    "docs": 10,
    "matrix": 5,
@@ -106,7 +106,7 @@
   "demo": 0
  },
  "moderation": {
-  "reports": 62,
+  "reports": 65,
   "report_issuers": 3,
   "label_issuers": 1
  },
@@ -118,7 +118,7 @@
   },
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-11-26",
+   "date": "2026-11-27",
    "signed_by": "release key"
   }
  },
@@ -204,7 +204,7 @@
    "automatic": true,
    "policy": "Automatic. Labels posts with profanity (swearing, oaths) and sexual words, from its own word lists in nine languages: whole words and phrases only, at least two in a post or one in a very short post; insults are not labelled. Describes, never sanctions. https://github.com/unseenet/unseenet-watchman",
    "fingerprint": "qsr3vivzigx6ynyk",
-   "published": 47,
+   "published": 50,
    "nodes_following": 0,
    "recommended_for": []
   },
@@ -400,7 +400,7 @@
   }
  },
  "canary": {
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "posted": 4,
   "everywhere": 4
  },
@@ -857,11 +857,20 @@
   {
    "date": "2026-11-27",
    "categories": {
-    "feed": 301,
-    "system": 5,
-    "post": 9
+    "feed": 503,
+    "system": 10,
+    "post": 19
    },
-   "keys": 17
+   "keys": 21
+  },
+  {
+   "date": "2026-11-28",
+   "categories": {
+    "feed": 201,
+    "system": 5,
+    "post": 11
+   },
+   "keys": 14
   }
  ]
 }
