@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-11-28T14:09:48Z",
+ "generated": "2026-11-29T14:11:47Z",
  "categories": [
   "post",
   "chat",
@@ -52,11 +52,11 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1346,
-   "feed": 14568,
+   "system": 1352,
+   "feed": 14913,
    "reaction": 5,
    "chat": 77,
-   "post": 614,
+   "post": 631,
    "page": 31,
    "imported": 3,
    "private": 26,
@@ -67,16 +67,16 @@
    "ripening": 82,
    "profiles": 83,
    "state": 289,
-   "reports": 65,
-   "control": 383,
-   "lists": 444
+   "reports": 66,
+   "control": 382,
+   "lists": 450
   },
   "counted_since_start": {
-   "system": 1708,
+   "system": 1717,
    "private": 95,
-   "post": 661,
+   "post": 678,
    "imported": 6900,
-   "feed": 14576,
+   "feed": 14921,
    "chat": 91,
    "comment": 14,
    "page": 46,
@@ -85,9 +85,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 11934,
-   "alt": 2563,
-   "unseenet": 598,
+   "dk": 12234,
+   "alt": 2607,
+   "unseenet": 615,
    "demo": 49,
    "docs": 10,
    "matrix": 5,
@@ -106,7 +106,7 @@
   "demo": 0
  },
  "moderation": {
-  "reports": 65,
+  "reports": 66,
   "report_issuers": 3,
   "label_issuers": 1
  },
@@ -118,7 +118,7 @@
   },
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "signed_by": "release key"
   }
  },
@@ -204,7 +204,7 @@
    "automatic": true,
    "policy": "Automatic. Labels posts with profanity (swearing, oaths) and sexual words, from its own word lists in nine languages: whole words and phrases only, at least two in a post or one in a very short post; insults are not labelled. Describes, never sanctions. https://github.com/unseenet/unseenet-watchman",
    "fingerprint": "qsr3vivzigx6ynyk",
-   "published": 50,
+   "published": 51,
    "nodes_following": 0,
    "recommended_for": []
   },
@@ -400,7 +400,7 @@
   }
  },
  "canary": {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "posted": 4,
   "everywhere": 4
  },
@@ -866,11 +866,20 @@
   {
    "date": "2026-11-28",
    "categories": {
-    "feed": 201,
-    "system": 5,
-    "post": 11
+    "feed": 364,
+    "system": 7,
+    "post": 16
    },
-   "keys": 14
+   "keys": 19
+  },
+  {
+   "date": "2026-11-29",
+   "categories": {
+    "feed": 182,
+    "system": 7,
+    "post": 12
+   },
+   "keys": 9
   }
  ]
 }
