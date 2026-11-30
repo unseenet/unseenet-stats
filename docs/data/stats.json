@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-11-29T14:11:47Z",
+ "generated": "2026-11-30T16:51:39Z",
  "categories": [
   "post",
   "chat",
@@ -52,43 +52,43 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1352,
-   "feed": 14913,
+   "system": 1360,
+   "feed": 15479,
    "reaction": 5,
-   "chat": 77,
-   "post": 631,
+   "chat": 82,
+   "post": 652,
    "page": 31,
    "imported": 3,
-   "private": 26,
-   "comment": 12,
+   "private": 28,
+   "comment": 15,
    "edit": 1
   },
   "system_parts": {
-   "ripening": 82,
+   "ripening": 83,
    "profiles": 83,
-   "state": 289,
+   "state": 290,
    "reports": 66,
-   "control": 382,
-   "lists": 450
+   "control": 383,
+   "lists": 455
   },
   "counted_since_start": {
-   "system": 1717,
-   "private": 95,
-   "post": 678,
+   "system": 1726,
+   "private": 98,
+   "post": 699,
    "imported": 6900,
-   "feed": 14921,
-   "chat": 91,
-   "comment": 14,
+   "feed": 15487,
+   "chat": 96,
+   "comment": 17,
    "page": 46,
    "reaction": 7,
    "closed": 2,
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 12234,
-   "alt": 2607,
-   "unseenet": 615,
-   "demo": 49,
+   "dk": 12711,
+   "alt": 2685,
+   "unseenet": 636,
+   "demo": 54,
    "docs": 10,
    "matrix": 5,
    "test": 1
@@ -96,12 +96,12 @@
  },
  "keys": {
   "active_7": 37,
-  "active_30": 43,
+  "active_30": 42,
   "active_90": 49,
   "profiles": 43,
   "inboxes": 57,
   "names": 5,
-  "people_30": 12,
+  "people_30": 11,
   "bots": 35,
   "demo": 0
  },
@@ -118,7 +118,7 @@
   },
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "signed_by": "release key"
   }
  },
@@ -400,7 +400,7 @@
   }
  },
  "canary": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "posted": 4,
   "everywhere": 4
  },
@@ -875,11 +875,23 @@
   {
    "date": "2026-11-29",
    "categories": {
-    "feed": 182,
-    "system": 7,
-    "post": 12
+    "feed": 349,
+    "system": 10,
+    "post": 16,
+    "private": 3
    },
-   "keys": 9
+   "keys": 15
+  },
+  {
+   "date": "2026-11-30",
+   "categories": {
+    "feed": 399,
+    "chat": 5,
+    "system": 6,
+    "post": 17,
+    "comment": 3
+   },
+   "keys": 29
   }
  ]
 }
