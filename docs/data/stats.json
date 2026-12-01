@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-11-30T16:51:39Z",
+ "generated": "2026-12-01T23:49:43Z",
  "categories": [
   "post",
   "chat",
@@ -52,11 +52,11 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1360,
-   "feed": 15479,
+   "system": 1365,
+   "feed": 16238,
    "reaction": 5,
    "chat": 82,
-   "post": 652,
+   "post": 675,
    "page": 31,
    "imported": 3,
    "private": 28,
@@ -64,19 +64,19 @@
    "edit": 1
   },
   "system_parts": {
-   "ripening": 83,
+   "ripening": 82,
    "profiles": 83,
    "state": 290,
-   "reports": 66,
+   "reports": 67,
    "control": 383,
-   "lists": 455
+   "lists": 460
   },
   "counted_since_start": {
-   "system": 1726,
+   "system": 1734,
    "private": 98,
-   "post": 699,
+   "post": 722,
    "imported": 6900,
-   "feed": 15487,
+   "feed": 16246,
    "chat": 96,
    "comment": 17,
    "page": 46,
@@ -85,9 +85,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 12711,
-   "alt": 2685,
-   "unseenet": 636,
+   "dk": 13321,
+   "alt": 2833,
+   "unseenet": 659,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
@@ -96,17 +96,17 @@
  },
  "keys": {
   "active_7": 37,
-  "active_30": 42,
+  "active_30": 41,
   "active_90": 49,
   "profiles": 43,
   "inboxes": 57,
   "names": 5,
-  "people_30": 11,
+  "people_30": 10,
   "bots": 35,
   "demo": 0
  },
  "moderation": {
-  "reports": 66,
+  "reports": 67,
   "report_issuers": 3,
   "label_issuers": 1
  },
@@ -118,7 +118,7 @@
   },
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "signed_by": "release key"
   }
  },
@@ -204,7 +204,7 @@
    "automatic": true,
    "policy": "Automatic. Labels posts with profanity (swearing, oaths) and sexual words, from its own word lists in nine languages: whole words and phrases only, at least two in a post or one in a very short post; insults are not labelled. Describes, never sanctions. https://github.com/unseenet/unseenet-watchman",
    "fingerprint": "qsr3vivzigx6ynyk",
-   "published": 51,
+   "published": 52,
    "nodes_following": 0,
    "recommended_for": []
   },
@@ -400,7 +400,7 @@
   }
  },
  "canary": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "posted": 4,
   "everywhere": 4
  },
@@ -885,13 +885,22 @@
   {
    "date": "2026-11-30",
    "categories": {
-    "feed": 399,
+    "feed": 584,
     "chat": 5,
-    "system": 6,
+    "system": 8,
     "post": 17,
     "comment": 3
    },
-   "keys": 29
+   "keys": 33
+  },
+  {
+   "date": "2026-12-01",
+   "categories": {
+    "feed": 574,
+    "system": 6,
+    "post": 23
+   },
+   "keys": 27
   }
  ]
 }
