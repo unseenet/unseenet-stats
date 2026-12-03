@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-01T23:49:43Z",
+ "generated": "2026-12-03T04:56:47Z",
  "categories": [
   "post",
   "chat",
@@ -52,11 +52,11 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1365,
-   "feed": 16238,
+   "system": 1372,
+   "feed": 16817,
    "reaction": 5,
    "chat": 82,
-   "post": 675,
+   "post": 710,
    "page": 31,
    "imported": 3,
    "private": 28,
@@ -64,19 +64,19 @@
    "edit": 1
   },
   "system_parts": {
-   "ripening": 82,
+   "ripening": 83,
    "profiles": 83,
    "state": 290,
    "reports": 67,
-   "control": 383,
-   "lists": 460
+   "control": 380,
+   "lists": 469
   },
   "counted_since_start": {
-   "system": 1734,
+   "system": 1748,
    "private": 98,
-   "post": 722,
+   "post": 757,
    "imported": 6900,
-   "feed": 16246,
+   "feed": 16825,
    "chat": 96,
    "comment": 17,
    "page": 46,
@@ -85,9 +85,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 13321,
-   "alt": 2833,
-   "unseenet": 659,
+   "dk": 13796,
+   "alt": 2936,
+   "unseenet": 694,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
@@ -96,12 +96,12 @@
  },
  "keys": {
   "active_7": 37,
-  "active_30": 41,
+  "active_30": 37,
   "active_90": 49,
   "profiles": 43,
   "inboxes": 57,
   "names": 5,
-  "people_30": 10,
+  "people_30": 8,
   "bots": 35,
   "demo": 0
  },
@@ -118,7 +118,7 @@
   },
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "signed_by": "release key"
   }
  },
@@ -253,7 +253,7 @@
      "gateways"
     ],
     "since": "2026-11-02",
-    "manifest": 3,
+    "manifest": 4,
     "members": 3,
     "full": 3,
     "on_probation": 0,
@@ -276,6 +276,14 @@
       "kind": "hierarchies",
       "counts": true,
       "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.sources@33adc73r3fncuznp",
+      "role": "where releases are fetched (sources list)",
+      "kind": "",
+      "counts": true,
+      "in_step": false,
       "moved": false
      },
      {
@@ -380,16 +388,7 @@
     ]
    }
   ],
-  "waiting": [
-   {
-    "group": "unseenet.sources@33adc73r3fncuznp",
-    "name": "unseenet.sources",
-    "members": 3,
-    "full": 3,
-    "since": "2026-11-03",
-    "same_as": []
-   }
-  ],
+  "waiting": [],
   "keepers": {
    "names": "unseenet.names@xvchjwehdhfptpza",
    "nodes": "the project key",
@@ -400,9 +399,9 @@
   }
  },
  "canary": {
-  "date": "2026-11-30",
-  "posted": 4,
-  "everywhere": 4
+  "date": "2026-12-02",
+  "posted": 0,
+  "everywhere": 0
  },
  "gateways": {
   "matrix": {
@@ -901,6 +900,24 @@
     "post": 23
    },
    "keys": 27
+  },
+  {
+   "date": "2026-12-02",
+   "categories": {
+    "feed": 541,
+    "system": 9,
+    "post": 27
+   },
+   "keys": 22
+  },
+  {
+   "date": "2026-12-03",
+   "categories": {
+    "feed": 38,
+    "system": 5,
+    "post": 8
+   },
+   "keys": 12
   }
  ]
 }
