@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-16T01:07:09Z",
+ "generated": "2026-12-16T15:57:05Z",
  "categories": [
   "post",
   "chat",
@@ -52,11 +52,11 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1425,
-   "feed": 23370,
+   "system": 1431,
+   "feed": 23699,
    "reaction": 5,
    "chat": 82,
-   "post": 949,
+   "post": 959,
    "page": 31,
    "imported": 3,
    "private": 8,
@@ -64,19 +64,19 @@
    "edit": 1
   },
   "system_parts": {
-   "ripening": 82,
+   "ripening": 84,
    "profiles": 83,
    "state": 290,
    "reports": 72,
-   "control": 368,
-   "lists": 530
+   "control": 367,
+   "lists": 535
   },
   "counted_since_start": {
-   "system": 1845,
+   "system": 1852,
    "private": 103,
-   "post": 996,
+   "post": 1006,
    "imported": 6900,
-   "feed": 23378,
+   "feed": 23707,
    "chat": 96,
    "comment": 18,
    "page": 46,
@@ -85,9 +85,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 19224,
-   "alt": 4029,
-   "unseenet": 933,
+   "dk": 19511,
+   "alt": 4070,
+   "unseenet": 943,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
@@ -111,15 +111,15 @@
   "label_issuers": 1
  },
  "releases": {
+  "dev": {
+   "version": "0.7.2.dev58",
+   "date": "2026-12-16",
+   "signed_by": "release key"
+  },
   "stable": {
    "version": "0.7.0",
    "date": "2026-11-02",
    "signed_by": "project key"
-  },
-  "dev": {
-   "version": "0.7.2.dev58",
-   "date": "2026-12-14",
-   "signed_by": "release key"
   }
  },
  "node_list": {
@@ -1032,11 +1032,11 @@
   {
    "date": "2026-12-16",
    "categories": {
-    "feed": 24,
-    "system": 5,
-    "post": 4
+    "feed": 353,
+    "system": 12,
+    "post": 14
    },
-   "keys": 10
+   "keys": 21
   }
  ]
 }
