@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-20T10:47:22Z",
+ "generated": "2026-12-21T12:57:34Z",
  "categories": [
   "post",
   "chat",
@@ -52,15 +52,15 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1453,
-   "feed": 25540,
+   "system": 1459,
+   "feed": 26000,
    "reaction": 5,
    "chat": 82,
-   "post": 1033,
+   "post": 1056,
    "page": 31,
    "imported": 3,
    "private": 8,
-   "comment": 16,
+   "comment": 17,
    "edit": 1
   },
   "system_parts": {
@@ -69,25 +69,25 @@
    "state": 290,
    "reports": 77,
    "control": 367,
-   "lists": 553
+   "lists": 559
   },
   "counted_since_start": {
-   "system": 1881,
+   "system": 1889,
    "private": 103,
-   "post": 1080,
+   "post": 1103,
    "imported": 6900,
-   "feed": 25548,
+   "feed": 26008,
    "chat": 96,
-   "comment": 18,
+   "comment": 19,
    "page": 46,
    "reaction": 7,
    "closed": 2,
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 20998,
-   "alt": 4418,
-   "unseenet": 1017,
+   "dk": 21395,
+   "alt": 4474,
+   "unseenet": 1040,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
@@ -95,7 +95,7 @@
   }
  },
  "keys": {
-  "active_7": 37,
+  "active_7": 36,
   "active_30": 37,
   "active_90": 49,
   "profiles": 43,
@@ -113,7 +113,7 @@
  "releases": {
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "signed_by": "release key"
   },
   "stable": {
@@ -399,7 +399,7 @@
   }
  },
  "canary": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "posted": 4,
   "everywhere": 4
  },
@@ -1068,11 +1068,21 @@
   {
    "date": "2026-12-20",
    "categories": {
-    "feed": 155,
-    "system": 5,
-    "post": 10
+    "feed": 342,
+    "system": 8,
+    "post": 20
    },
-   "keys": 9
+   "keys": 14
+  },
+  {
+   "date": "2026-12-21",
+   "categories": {
+    "feed": 273,
+    "system": 5,
+    "post": 13,
+    "comment": 1
+   },
+   "keys": 23
   }
  ]
 }
