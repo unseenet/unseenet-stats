@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-23T12:15:53Z",
+ "generated": "2026-12-24T12:23:59Z",
  "categories": [
   "post",
   "chat",
@@ -21,27 +21,24 @@
    "unseenet 0.7.0": 3,
    "unseenet 0.7.1": 1
   },
-  "list_updated": "2026-10-17"
+  "list_updated": ""
  },
  "groups": {
-  "total": 108,
+  "total": 124,
   "by_type": {
-   "channel": 50,
-   "moderated": 32,
-   "open": 26
+   "open": 124
   },
   "by_view": {
-   "threads": 51,
-   "feed": 47,
-   "chat": 8,
-   "pages": 2
+   "threads": 124
   },
   "by_hierarchy": {
-   "test": 33,
+   "test": 34,
    "alt": 31,
-   "unseenet": 21,
+   "unseenet": 30,
    "dk": 16,
    "demo": 5,
+   "operator": 5,
+   "contact": 1,
    "docs": 1,
    "matrix": 1
   },
@@ -52,15 +49,15 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1471,
-   "feed": 27048,
+   "system": 901,
+   "post": 29048,
    "reaction": 5,
    "chat": 82,
-   "post": 1087,
-   "page": 31,
    "imported": 3,
-   "private": 8,
+   "closed": 8,
+   "feed": 177,
    "comment": 17,
+   "page": 16,
    "edit": 1
   },
   "system_parts": {
@@ -68,41 +65,40 @@
    "profiles": 83,
    "state": 290,
    "reports": 78,
-   "control": 368,
-   "lists": 569
+   "control": 367
   },
   "counted_since_start": {
-   "system": 1905,
+   "system": 1906,
    "private": 103,
-   "post": 1134,
+   "post": 29051,
    "imported": 6900,
-   "feed": 27056,
+   "feed": 27057,
    "chat": 96,
    "comment": 19,
    "page": 46,
    "reaction": 7,
-   "closed": 2,
+   "closed": 10,
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 22249,
-   "alt": 4666,
-   "unseenet": 1071,
+   "dk": 22634,
+   "alt": 4753,
+   "unseenet": 1672,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
-   "test": 1
+   "test": 2
   }
  },
  "keys": {
-  "active_7": 37,
-  "active_30": 37,
-  "active_90": 49,
+  "active_7": 39,
+  "active_30": 43,
+  "active_90": 58,
   "profiles": 43,
-  "inboxes": 57,
+  "inboxes": 51,
   "names": 5,
-  "people_30": 8,
-  "bots": 35,
+  "people_30": 43,
+  "bots": 0,
   "demo": 0
  },
  "moderation": {
@@ -110,18 +106,7 @@
   "report_issuers": 3,
   "label_issuers": 1
  },
- "releases": {
-  "stable": {
-   "version": "0.7.0",
-   "date": "2026-11-02",
-   "signed_by": "project key"
-  },
-  "dev": {
-   "version": "0.7.2.dev58",
-   "date": "2026-12-22",
-   "signed_by": "release key"
-  }
- },
+ "releases": {},
  "node_list": {
   "list": [
    {
@@ -155,242 +140,20 @@
     90
    ]
   },
-  "on_stable": 3
+  "on_stable": 0
  },
  "entrances": {
-  "listed": 2,
-  "updated": "2026-10-21",
-  "list": [
-   {
-    "name": "unseenet-entrance-1",
-    "url": "https://129.151.209.26/",
-    "onion": true,
-    "answers": true
-   },
-   {
-    "name": "unseenet-entrance-test",
-    "url": "",
-    "onion": true
-   }
-  ],
-  "answering": 1
+  "listed": 0,
+  "list": []
  },
- "gateway_directory": [
-  {
-   "name": "Unseenet project gateway",
-   "groups": 1,
-   "networks": [
-    {
-     "network": "matrix",
-     "import": true,
-     "export": true
-    }
-   ]
-  }
- ],
- "hierarchies": {
-  "total": 34,
-  "updated": "2026-10-31",
-  "by_policy": {
-   "reserved": 29,
-   "free": 4,
-   "governed": 1
-  }
- },
- "issuers": [
-  {
-   "kind": "labels",
-   "title": "Content labels",
-   "automatic": true,
-   "policy": "Automatic. Labels posts with profanity (swearing, oaths) and sexual words, from its own word lists in nine languages: whole words and phrases only, at least two in a post or one in a very short post; insults are not labelled. Describes, never sanctions. https://github.com/unseenet/unseenet-watchman",
-   "fingerprint": "qsr3vivzigx6ynyk",
-   "published": 63,
-   "nodes_following": 0,
-   "recommended_for": []
-  },
-  {
-   "kind": "reports",
-   "title": "Spam reports",
-   "automatic": false,
-   "policy": "Spam reports from the Unseenet project: floods of the same text, phishing and malware, in the hierarchies the project looks after. Reports name posts, and keys for at most a year; they are made by people, not programs. Nothing is hidden for anyone who does not follow this issuer.",
-   "fingerprint": "5ymy3tyxdiol6jdf",
-   "published": 3,
-   "nodes_following": 4,
-   "recommended_for": [
-    "unseenet.*"
-   ]
-  },
-  {
-   "kind": "reports",
-   "title": "Spam reports",
-   "automatic": true,
-   "policy": "Automatic. Reports posts that look like spam: the same text from many new keys, the same text from one key in many groups, or links to domains on URI blocklists for spam. A key only after repeated findings, for 30 days. https://github.com/unseenet/unseenet-watchman",
-   "fingerprint": "rbct47jjhnp5peqb",
-   "published": 12,
-   "nodes_following": 4,
-   "recommended_for": []
-  },
-  {
-   "kind": "reports",
-   "title": "Spam reports",
-   "automatic": true,
-   "policy": "Automatic. Reports posts with links to domains on URI blocklists for phishing and malware. A key only after repeated findings, for 30 days. https://github.com/unseenet/unseenet-watchman",
-   "fingerprint": "wtgz6hv3kmyyfanw",
-   "published": 0,
-   "nodes_following": 4,
-   "recommended_for": []
-  }
- ],
+ "gateway_directory": [],
+ "hierarchies": {},
+ "issuers": [],
  "councils": {
-  "list": [
-   {
-    "group": "unseenet.lists@727td54rrn4glwoh",
-    "name": "unseenet.lists",
-    "keeps": [],
-    "takes_on": [
-     "nodes",
-     "hierarchies",
-     "gateways"
-    ],
-    "since": "2026-11-02",
-    "manifest": 4,
-    "members": 3,
-    "full": 3,
-    "on_probation": 0,
-    "quorum": 2,
-    "min_level": 3,
-    "disputed": false,
-    "founding_until": "2029-11-02",
-    "parts": [
-     {
-      "group": "unseenet.nodes@gjv472lkhc375x4h",
-      "role": "the list of nodes",
-      "kind": "nodes",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.hierarchies@mgfepu2oyno57n7l",
-      "role": "the hierarchies (root list)",
-      "kind": "hierarchies",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.sources@33adc73r3fncuznp",
-      "role": "where releases are fetched (sources list)",
-      "kind": "",
-      "counts": true,
-      "in_step": false,
-      "moved": false
-     },
-     {
-      "group": "unseenet.gateways@fzfnyoi7woukrk4k",
-      "role": "the gateway directory",
-      "kind": "gateways",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.lists.claims@gxxnmizpk4r5jl35",
-      "role": "hierarchy claims",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.lists.reports@27hi42lyuil34u7n",
-      "role": "measurements (reports)",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.lists.proposals@oekxy7cbxvezla4f",
-      "role": "proposals",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.lists.talk@kqnzkpehce6a3f4d",
-      "role": "talk",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.lists.log@n2yigha5ahdg76o2",
-      "role": "log",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     }
-    ]
-   },
-   {
-    "group": "unseenet.names@xvchjwehdhfptpza",
-    "name": "unseenet.names",
-    "keeps": [
-     "names"
-    ],
-    "takes_on": [],
-    "since": "2026-11-02",
-    "manifest": 1,
-    "members": 3,
-    "full": 3,
-    "on_probation": 0,
-    "quorum": 2,
-    "min_level": 3,
-    "disputed": false,
-    "founding_until": "2029-11-02",
-    "parts": [
-     {
-      "group": "unseenet.names.claims@cpphmdeq57oz4omb",
-      "role": "name claims",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.names.proposals@kbxsj7hfmpusksot",
-      "role": "proposals",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.names.talk@kzf4hg6vourxezk4",
-      "role": "talk",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     },
-     {
-      "group": "unseenet.names.log@l3r7ievzehgxtz3c",
-      "role": "log",
-      "kind": "",
-      "counts": true,
-      "in_step": true,
-      "moved": false
-     }
-    ]
-   }
-  ],
+  "list": [],
   "waiting": [],
   "keepers": {
-   "names": "unseenet.names@xvchjwehdhfptpza",
+   "names": "the project key",
    "nodes": "the project key",
    "hierarchies": "the project key",
    "entrances": "the project key",
@@ -399,7 +162,7 @@
   }
  },
  "canary": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "posted": 4,
   "everywhere": 4
  },
@@ -424,7 +187,7 @@
    "date": "2026-10-16",
    "categories": {
     "system": 39,
-    "post": 8,
+    "post": 16,
     "private": 10
    },
    "keys": 4
@@ -433,7 +196,7 @@
    "date": "2026-10-17",
    "categories": {
     "system": 30,
-    "post": 3,
+    "post": 19,
     "imported": 2,
     "private": 8
    },
@@ -445,7 +208,7 @@
     "system": 25,
     "feed": 15,
     "chat": 14,
-    "post": 13,
+    "post": 32,
     "imported": 1,
     "private": 16
    },
@@ -458,10 +221,10 @@
     "chat": 10,
     "system": 28,
     "imported": 4,
-    "post": 4,
+    "post": 20,
     "private": 14
    },
-   "keys": 10
+   "keys": 11
   },
   {
    "date": "2026-10-20",
@@ -469,7 +232,7 @@
     "feed": 8,
     "chat": 2,
     "system": 19,
-    "post": 9
+    "post": 15
    },
    "keys": 14
   },
@@ -479,7 +242,7 @@
     "feed": 9,
     "chat": 1,
     "system": 47,
-    "post": 2,
+    "post": 39,
     "private": 1
    },
    "keys": 7
@@ -489,7 +252,7 @@
    "categories": {
     "feed": 14,
     "chat": 9,
-    "post": 8,
+    "post": 41,
     "system": 64,
     "private": 1
    },
@@ -499,7 +262,7 @@
    "date": "2026-10-23",
    "categories": {
     "feed": 29,
-    "post": 5,
+    "post": 42,
     "system": 79
    },
    "keys": 15
@@ -511,9 +274,10 @@
     "imported": 25,
     "system": 93,
     "comment": 2,
-    "page": 1
+    "page": 1,
+    "post": 41
    },
-   "keys": 9
+   "keys": 10
   },
   {
    "date": "2026-10-25",
@@ -521,12 +285,12 @@
     "feed": 9,
     "system": 84,
     "imported": 6,
-    "post": 11,
+    "post": 28,
     "chat": 5,
     "page": 15,
     "private": 1
    },
-   "keys": 9
+   "keys": 10
   },
   {
    "date": "2026-10-26",
@@ -536,9 +300,10 @@
     "chat": 8,
     "system": 27,
     "comment": 2,
-    "private": 6
+    "private": 6,
+    "post": 23
    },
-   "keys": 13
+   "keys": 16
   },
   {
    "date": "2026-10-27",
@@ -549,7 +314,7 @@
     "comment": 1,
     "chat": 3,
     "reaction": 1,
-    "post": 8,
+    "post": 35,
     "private": 7
    },
    "keys": 10
@@ -564,41 +329,42 @@
     "chat": 1,
     "comment": 3,
     "private": 3,
-    "page": 5
+    "page": 5,
+    "post": 17
    },
-   "keys": 7
+   "keys": 8
   },
   {
    "date": "2026-10-29",
    "categories": {
     "feed": 10,
     "imported": 713,
-    "post": 14,
+    "post": 39,
     "system": 58,
     "reaction": 1,
     "chat": 2
    },
-   "keys": 10
+   "keys": 11
   },
   {
    "date": "2026-10-30",
    "categories": {
     "feed": 92,
     "imported": 714,
-    "post": 32,
+    "post": 131,
     "system": 212,
     "page": 10,
     "chat": 4,
     "edit": 1,
     "private": 1
    },
-   "keys": 21
+   "keys": 22
   },
   {
    "date": "2026-10-31",
    "categories": {
     "feed": 548,
-    "post": 24,
+    "post": 591,
     "imported": 829,
     "system": 121,
     "chat": 7,
@@ -613,32 +379,32 @@
     "page": 13,
     "system": 58,
     "imported": 274,
-    "post": 6,
+    "post": 424,
     "chat": 1
    },
-   "keys": 15
+   "keys": 19
   },
   {
    "date": "2026-11-02",
    "categories": {
     "feed": 528,
     "chat": 13,
-    "post": 68,
+    "post": 598,
     "system": 169,
     "comment": 2
    },
-   "keys": 35
+   "keys": 36
   },
   {
    "date": "2026-11-03",
    "categories": {
     "feed": 532,
     "system": 55,
-    "post": 18,
+    "post": 558,
     "reaction": 1,
     "private": 8
    },
-   "keys": 23
+   "keys": 25
   },
   {
    "date": "2026-11-04",
@@ -646,45 +412,45 @@
     "feed": 531,
     "system": 36,
     "private": 14,
-    "post": 17
+    "post": 552
    },
-   "keys": 27
+   "keys": 28
   },
   {
    "date": "2026-11-05",
    "categories": {
     "feed": 556,
     "system": 32,
-    "post": 16
+    "post": 577
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-06",
    "categories": {
     "feed": 568,
     "system": 33,
-    "post": 16
+    "post": 588
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-07",
    "categories": {
     "feed": 376,
     "system": 33,
-    "post": 16
+    "post": 396
    },
-   "keys": 19
+   "keys": 20
   },
   {
    "date": "2026-11-08",
    "categories": {
     "feed": 362,
     "system": 29,
-    "post": 16
+    "post": 384
    },
-   "keys": 17
+   "keys": 19
   },
   {
    "date": "2026-11-09",
@@ -692,128 +458,128 @@
     "feed": 547,
     "chat": 6,
     "system": 11,
-    "post": 16,
+    "post": 558,
     "comment": 2
    },
-   "keys": 31
+   "keys": 32
   },
   {
    "date": "2026-11-10",
    "categories": {
     "feed": 535,
     "system": 7,
-    "post": 16
+    "post": 555
    },
-   "keys": 25
+   "keys": 26
   },
   {
    "date": "2026-11-11",
    "categories": {
     "feed": 572,
     "system": 8,
-    "post": 16
+    "post": 592
    },
-   "keys": 25
+   "keys": 26
   },
   {
    "date": "2026-11-12",
    "categories": {
     "feed": 557,
     "system": 9,
-    "post": 16
+    "post": 577
    },
-   "keys": 25
+   "keys": 26
   },
   {
    "date": "2026-11-13",
    "categories": {
     "feed": 542,
     "system": 21,
-    "post": 13
+    "post": 558
    },
-   "keys": 28
+   "keys": 29
   },
   {
    "date": "2026-11-14",
    "categories": {
     "feed": 369,
     "system": 15,
-    "post": 15,
+    "post": 387,
     "private": 3
    },
-   "keys": 20
+   "keys": 21
   },
   {
    "date": "2026-11-15",
    "categories": {
     "feed": 341,
     "system": 10,
-    "post": 15
+    "post": 361
    },
-   "keys": 13
+   "keys": 15
   },
   {
    "date": "2026-11-16",
    "categories": {
     "feed": 530,
     "system": 10,
-    "post": 14
+    "post": 548
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-17",
    "categories": {
     "feed": 580,
     "system": 15,
-    "post": 38
+    "post": 622
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-18",
    "categories": {
     "feed": 554,
     "system": 8,
-    "post": 18
+    "post": 576
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-19",
    "categories": {
     "feed": 577,
     "system": 10,
-    "post": 17
+    "post": 598
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-20",
    "categories": {
     "feed": 538,
     "system": 8,
-    "post": 17
+    "post": 559
    },
-   "keys": 25
+   "keys": 26
   },
   {
    "date": "2026-11-21",
    "categories": {
     "feed": 365,
     "system": 8,
-    "post": 17
+    "post": 386
    },
-   "keys": 21
+   "keys": 22
   },
   {
    "date": "2026-11-22",
    "categories": {
     "feed": 367,
     "system": 11,
-    "post": 17
+    "post": 389
    },
-   "keys": 15
+   "keys": 17
   },
   {
    "date": "2026-11-23",
@@ -821,65 +587,66 @@
     "feed": 561,
     "chat": 5,
     "system": 8,
-    "post": 17,
+    "post": 572,
     "comment": 2
    },
-   "keys": 31
+   "keys": 32
   },
   {
    "date": "2026-11-24",
    "categories": {
     "feed": 570,
     "system": 8,
-    "post": 18
+    "post": 592
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-11-25",
    "categories": {
     "feed": 576,
     "system": 7,
-    "post": 17
+    "post": 596
    },
-   "keys": 29
+   "keys": 30
   },
   {
    "date": "2026-11-26",
    "categories": {
     "feed": 531,
     "system": 7,
-    "post": 17
+    "post": 552
    },
-   "keys": 21
+   "keys": 22
   },
   {
    "date": "2026-11-27",
    "categories": {
     "feed": 503,
     "system": 10,
-    "post": 19
+    "post": 525
    },
-   "keys": 21
+   "keys": 22
   },
   {
    "date": "2026-11-28",
    "categories": {
     "feed": 364,
     "system": 7,
-    "post": 16
+    "post": 383
    },
-   "keys": 19
+   "keys": 20
   },
   {
    "date": "2026-11-29",
    "categories": {
     "feed": 349,
     "system": 10,
-    "post": 16,
-    "private": 3
+    "post": 370,
+    "private": 3,
+    "closed": 3
    },
-   "keys": 15
+   "keys": 17
   },
   {
    "date": "2026-11-30",
@@ -887,144 +654,145 @@
     "feed": 584,
     "chat": 5,
     "system": 8,
-    "post": 17,
+    "post": 595,
     "comment": 3
    },
-   "keys": 33
+   "keys": 34
   },
   {
    "date": "2026-12-01",
    "categories": {
     "feed": 574,
     "system": 6,
-    "post": 23
+    "post": 600
    },
-   "keys": 27
+   "keys": 28
   },
   {
    "date": "2026-12-02",
    "categories": {
     "feed": 541,
     "system": 9,
-    "post": 27
+    "post": 572
    },
-   "keys": 22
+   "keys": 23
   },
   {
    "date": "2026-12-03",
    "categories": {
     "feed": 555,
     "system": 8,
-    "post": 18
+    "post": 577
    },
-   "keys": 28
+   "keys": 29
   },
   {
    "date": "2026-12-04",
    "categories": {
     "feed": 538,
     "system": 7,
-    "post": 18,
-    "private": 5
+    "post": 559,
+    "private": 5,
+    "closed": 5
    },
-   "keys": 26
+   "keys": 27
   },
   {
    "date": "2026-12-05",
    "categories": {
     "feed": 411,
     "system": 7,
-    "post": 17
+    "post": 431
    },
-   "keys": 21
+   "keys": 22
   },
   {
    "date": "2026-12-06",
    "categories": {
     "feed": 375,
     "system": 8,
-    "post": 18
+    "post": 398
    },
-   "keys": 17
+   "keys": 19
   },
   {
    "date": "2026-12-07",
    "categories": {
     "feed": 562,
     "system": 11,
-    "post": 18,
+    "post": 575,
     "comment": 1
    },
-   "keys": 29
+   "keys": 30
   },
   {
    "date": "2026-12-08",
    "categories": {
     "feed": 593,
     "system": 7,
-    "post": 19
+    "post": 616
    },
-   "keys": 25
+   "keys": 26
   },
   {
    "date": "2026-12-09",
    "categories": {
     "feed": 588,
     "system": 7,
-    "post": 19
+    "post": 611
    },
-   "keys": 27
+   "keys": 28
   },
   {
    "date": "2026-12-10",
    "categories": {
     "feed": 579,
     "system": 6,
-    "post": 21
+    "post": 603
    },
-   "keys": 28
+   "keys": 29
   },
   {
    "date": "2026-12-11",
    "categories": {
     "feed": 541,
     "system": 8,
-    "post": 19
+    "post": 564
    },
-   "keys": 27
+   "keys": 29
   },
   {
    "date": "2026-12-12",
    "categories": {
     "feed": 375,
     "system": 11,
-    "post": 19
+    "post": 400
    },
-   "keys": 22
+   "keys": 26
   },
   {
    "date": "2026-12-13",
    "categories": {
     "feed": 330,
     "system": 8,
-    "post": 21
+    "post": 356
    },
-   "keys": 16
+   "keys": 18
   },
   {
    "date": "2026-12-14",
    "categories": {
     "feed": 570,
     "system": 8,
-    "post": 18
+    "post": 586
    },
-   "keys": 30
+   "keys": 31
   },
   {
    "date": "2026-12-15",
    "categories": {
     "feed": 550,
-    "post": 18,
+    "post": 567,
     "system": 1
    },
    "keys": 24
@@ -1034,73 +802,82 @@
    "categories": {
     "feed": 539,
     "system": 12,
-    "post": 19
+    "post": 566
    },
-   "keys": 27
+   "keys": 28
   },
   {
    "date": "2026-12-17",
    "categories": {
     "feed": 562,
     "system": 7,
-    "post": 19
+    "post": 585
    },
-   "keys": 27
+   "keys": 28
   },
   {
    "date": "2026-12-18",
    "categories": {
     "feed": 565,
     "system": 7,
-    "post": 19
+    "post": 586
    },
-   "keys": 25
+   "keys": 26
   },
   {
    "date": "2026-12-19",
    "categories": {
     "feed": 373,
     "system": 10,
-    "post": 21
+    "post": 397
    },
-   "keys": 21
+   "keys": 22
   },
   {
    "date": "2026-12-20",
    "categories": {
     "feed": 342,
     "system": 8,
-    "post": 20
+    "post": 367
    },
-   "keys": 14
+   "keys": 16
   },
   {
    "date": "2026-12-21",
    "categories": {
     "feed": 536,
     "system": 8,
-    "post": 18,
+    "post": 552,
     "comment": 1
    },
-   "keys": 32
+   "keys": 33
   },
   {
    "date": "2026-12-22",
    "categories": {
     "feed": 533,
     "system": 7,
-    "post": 18
+    "post": 555
    },
-   "keys": 24
+   "keys": 25
   },
   {
    "date": "2026-12-23",
    "categories": {
     "feed": 252,
     "system": 6,
-    "post": 8
+    "post": 536
    },
-   "keys": 21
+   "keys": 28
+  },
+  {
+   "date": "2026-12-24",
+   "categories": {
+    "post": 232,
+    "feed": 1,
+    "system": 1
+   },
+   "keys": 18
   }
  ]
 }
