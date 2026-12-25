@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-24T12:23:59Z",
+ "generated": "2026-12-25T12:11:21Z",
  "categories": [
   "post",
   "chat",
@@ -21,24 +21,27 @@
    "unseenet 0.7.0": 3,
    "unseenet 0.7.1": 1
   },
-  "list_updated": ""
+  "list_updated": "2026-10-17"
  },
  "groups": {
-  "total": 124,
+  "total": 108,
   "by_type": {
-   "open": 124
+   "channel": 50,
+   "moderated": 32,
+   "open": 26
   },
   "by_view": {
-   "threads": 124
+   "threads": 51,
+   "feed": 47,
+   "chat": 8,
+   "pages": 2
   },
   "by_hierarchy": {
-   "test": 34,
+   "test": 33,
    "alt": 31,
-   "unseenet": 30,
+   "unseenet": 21,
    "dk": 16,
    "demo": 5,
-   "operator": 5,
-   "contact": 1,
    "docs": 1,
    "matrix": 1
   },
@@ -49,15 +52,15 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 901,
-   "post": 29048,
+   "system": 1480,
+   "feed": 27825,
    "reaction": 5,
    "chat": 82,
+   "post": 1133,
+   "page": 31,
    "imported": 3,
-   "closed": 8,
-   "feed": 177,
+   "private": 8,
    "comment": 17,
-   "page": 16,
    "edit": 1
   },
   "system_parts": {
@@ -65,14 +68,15 @@
    "profiles": 83,
    "state": 290,
    "reports": 78,
-   "control": 367
+   "control": 367,
+   "lists": 579
   },
   "counted_since_start": {
-   "system": 1906,
+   "system": 1919,
    "private": 103,
-   "post": 29051,
+   "post": 29069,
    "imported": 6900,
-   "feed": 27057,
+   "feed": 27833,
    "chat": 96,
    "comment": 19,
    "page": 46,
@@ -81,24 +85,24 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 22634,
-   "alt": 4753,
-   "unseenet": 1672,
+   "dk": 22877,
+   "alt": 4813,
+   "unseenet": 1117,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
-   "test": 2
+   "test": 1
   }
  },
  "keys": {
-  "active_7": 39,
-  "active_30": 43,
-  "active_90": 58,
+  "active_7": 37,
+  "active_30": 37,
+  "active_90": 49,
   "profiles": 43,
-  "inboxes": 51,
+  "inboxes": 57,
   "names": 5,
-  "people_30": 43,
-  "bots": 0,
+  "people_30": 8,
+  "bots": 35,
   "demo": 0
  },
  "moderation": {
@@ -106,7 +110,13 @@
   "report_issuers": 3,
   "label_issuers": 1
  },
- "releases": {},
+ "releases": {
+  "dev": {
+   "version": "0.7.2.dev58",
+   "date": "2026-12-24",
+   "signed_by": "release key"
+  }
+ },
  "node_list": {
   "list": [
    {
@@ -143,17 +153,239 @@
   "on_stable": 0
  },
  "entrances": {
-  "listed": 0,
-  "list": []
+  "listed": 2,
+  "updated": "2026-10-21",
+  "list": [
+   {
+    "name": "unseenet-entrance-1",
+    "url": "https://129.151.209.26/",
+    "onion": true,
+    "answers": true
+   },
+   {
+    "name": "unseenet-entrance-test",
+    "url": "",
+    "onion": true
+   }
+  ],
+  "answering": 1
  },
- "gateway_directory": [],
- "hierarchies": {},
- "issuers": [],
+ "gateway_directory": [
+  {
+   "name": "Unseenet project gateway",
+   "groups": 1,
+   "networks": [
+    {
+     "network": "matrix",
+     "import": true,
+     "export": true
+    }
+   ]
+  }
+ ],
+ "hierarchies": {
+  "total": 34,
+  "updated": "2026-10-31",
+  "by_policy": {
+   "reserved": 29,
+   "free": 4,
+   "governed": 1
+  }
+ },
+ "issuers": [
+  {
+   "kind": "labels",
+   "title": "Content labels",
+   "automatic": true,
+   "policy": "Automatic. Labels posts with profanity (swearing, oaths) and sexual words, from its own word lists in nine languages: whole words and phrases only, at least two in a post or one in a very short post; insults are not labelled. Describes, never sanctions. https://github.com/unseenet/unseenet-watchman",
+   "fingerprint": "qsr3vivzigx6ynyk",
+   "published": 63,
+   "nodes_following": 0,
+   "recommended_for": []
+  },
+  {
+   "kind": "reports",
+   "title": "Spam reports",
+   "automatic": false,
+   "policy": "Spam reports from the Unseenet project: floods of the same text, phishing and malware, in the hierarchies the project looks after. Reports name posts, and keys for at most a year; they are made by people, not programs. Nothing is hidden for anyone who does not follow this issuer.",
+   "fingerprint": "5ymy3tyxdiol6jdf",
+   "published": 3,
+   "nodes_following": 4,
+   "recommended_for": [
+    "unseenet.*"
+   ]
+  },
+  {
+   "kind": "reports",
+   "title": "Spam reports",
+   "automatic": true,
+   "policy": "Automatic. Reports posts that look like spam: the same text from many new keys, the same text from one key in many groups, or links to domains on URI blocklists for spam. A key only after repeated findings, for 30 days. https://github.com/unseenet/unseenet-watchman",
+   "fingerprint": "rbct47jjhnp5peqb",
+   "published": 12,
+   "nodes_following": 4,
+   "recommended_for": []
+  },
+  {
+   "kind": "reports",
+   "title": "Spam reports",
+   "automatic": true,
+   "policy": "Automatic. Reports posts with links to domains on URI blocklists for phishing and malware. A key only after repeated findings, for 30 days. https://github.com/unseenet/unseenet-watchman",
+   "fingerprint": "wtgz6hv3kmyyfanw",
+   "published": 0,
+   "nodes_following": 4,
+   "recommended_for": []
+  }
+ ],
  "councils": {
-  "list": [],
+  "list": [
+   {
+    "group": "unseenet.lists@727td54rrn4glwoh",
+    "name": "unseenet.lists",
+    "keeps": [],
+    "takes_on": [
+     "nodes",
+     "hierarchies",
+     "gateways"
+    ],
+    "since": "2026-11-02",
+    "manifest": 4,
+    "members": 3,
+    "full": 3,
+    "on_probation": 0,
+    "quorum": 2,
+    "min_level": 3,
+    "disputed": false,
+    "founding_until": "2029-11-02",
+    "parts": [
+     {
+      "group": "unseenet.nodes@gjv472lkhc375x4h",
+      "role": "the list of nodes",
+      "kind": "nodes",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.hierarchies@mgfepu2oyno57n7l",
+      "role": "the hierarchies (root list)",
+      "kind": "hierarchies",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.sources@33adc73r3fncuznp",
+      "role": "where releases are fetched (sources list)",
+      "kind": "",
+      "counts": true,
+      "in_step": false,
+      "moved": false
+     },
+     {
+      "group": "unseenet.gateways@fzfnyoi7woukrk4k",
+      "role": "the gateway directory",
+      "kind": "gateways",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.lists.claims@gxxnmizpk4r5jl35",
+      "role": "hierarchy claims",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.lists.reports@27hi42lyuil34u7n",
+      "role": "measurements (reports)",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.lists.proposals@oekxy7cbxvezla4f",
+      "role": "proposals",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.lists.talk@kqnzkpehce6a3f4d",
+      "role": "talk",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.lists.log@n2yigha5ahdg76o2",
+      "role": "log",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     }
+    ]
+   },
+   {
+    "group": "unseenet.names@xvchjwehdhfptpza",
+    "name": "unseenet.names",
+    "keeps": [
+     "names"
+    ],
+    "takes_on": [],
+    "since": "2026-11-02",
+    "manifest": 1,
+    "members": 3,
+    "full": 3,
+    "on_probation": 0,
+    "quorum": 2,
+    "min_level": 3,
+    "disputed": false,
+    "founding_until": "2029-11-02",
+    "parts": [
+     {
+      "group": "unseenet.names.claims@cpphmdeq57oz4omb",
+      "role": "name claims",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.names.proposals@kbxsj7hfmpusksot",
+      "role": "proposals",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.names.talk@kzf4hg6vourxezk4",
+      "role": "talk",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     },
+     {
+      "group": "unseenet.names.log@l3r7ievzehgxtz3c",
+      "role": "log",
+      "kind": "",
+      "counts": true,
+      "in_step": true,
+      "moved": false
+     }
+    ]
+   }
+  ],
   "waiting": [],
   "keepers": {
-   "names": "the project key",
+   "names": "unseenet.names@xvchjwehdhfptpza",
    "nodes": "the project key",
    "hierarchies": "the project key",
    "entrances": "the project key",
@@ -162,7 +394,7 @@
   }
  },
  "canary": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "posted": 4,
   "everywhere": 4
  },
@@ -864,8 +1096,8 @@
   {
    "date": "2026-12-23",
    "categories": {
-    "feed": 252,
-    "system": 6,
+    "feed": 514,
+    "system": 8,
     "post": 536
    },
    "keys": 28
@@ -874,10 +1106,19 @@
    "date": "2026-12-24",
    "categories": {
     "post": 232,
-    "feed": 1,
-    "system": 1
+    "feed": 351,
+    "system": 7
    },
-   "keys": 18
+   "keys": 21
+  },
+  {
+   "date": "2026-12-25",
+   "categories": {
+    "feed": 164,
+    "system": 5,
+    "post": 18
+   },
+   "keys": 13
   }
  ]
 }
