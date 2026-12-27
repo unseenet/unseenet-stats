@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-26T11:39:00Z",
+ "generated": "2026-12-27T11:45:29Z",
  "categories": [
   "post",
   "chat",
@@ -52,11 +52,11 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1486,
-   "feed": 28155,
+   "system": 1490,
+   "feed": 28495,
    "reaction": 5,
    "chat": 82,
-   "post": 1151,
+   "post": 1164,
    "page": 31,
    "imported": 3,
    "private": 8,
@@ -64,19 +64,19 @@
    "edit": 1
   },
   "system_parts": {
-   "ripening": 84,
+   "ripening": 83,
    "profiles": 83,
    "state": 290,
    "reports": 78,
    "control": 367,
-   "lists": 584
+   "lists": 589
   },
   "counted_since_start": {
-   "system": 1926,
+   "system": 1933,
    "private": 103,
-   "post": 29087,
+   "post": 29100,
    "imported": 6900,
-   "feed": 28163,
+   "feed": 28503,
    "chat": 96,
    "comment": 19,
    "page": 46,
@@ -85,9 +85,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 23161,
-   "alt": 4858,
-   "unseenet": 1135,
+   "dk": 23462,
+   "alt": 4896,
+   "unseenet": 1148,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
@@ -113,7 +113,7 @@
  "releases": {
   "dev": {
    "version": "0.7.2.dev58",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "signed_by": "release key"
   }
  },
@@ -394,7 +394,7 @@
   }
  },
  "canary": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "posted": 4,
   "everywhere": 4
  },
@@ -1123,11 +1123,20 @@
   {
    "date": "2026-12-26",
    "categories": {
-    "feed": 169,
-    "system": 5,
+    "feed": 325,
+    "system": 7,
     "post": 18
    },
-   "keys": 12
+   "keys": 15
+  },
+  {
+   "date": "2026-12-27",
+   "categories": {
+    "feed": 184,
+    "system": 5,
+    "post": 13
+   },
+   "keys": 9
   }
  ]
 }
