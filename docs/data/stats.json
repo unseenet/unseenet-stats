@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated": "2026-12-31T13:02:16Z",
+ "generated": "2027-01-01T13:36:58Z",
  "categories": [
   "post",
   "chat",
@@ -51,11 +51,11 @@
  },
  "articles": {
   "on_nodes": {
-   "system": 1514,
-   "feed": 30326,
+   "system": 1525,
+   "feed": 30726,
    "reaction": 5,
    "chat": 82,
-   "post": 1243,
+   "post": 1265,
    "page": 31,
    "imported": 3,
    "private": 5,
@@ -63,19 +63,19 @@
    "edit": 1
   },
   "system_parts": {
-   "ripening": 83,
+   "ripening": 86,
    "profiles": 83,
    "state": 290,
    "reports": 81,
    "control": 367,
-   "lists": 610
+   "lists": 618
   },
   "counted_since_start": {
-   "system": 1966,
+   "system": 1980,
    "private": 103,
-   "post": 29179,
+   "post": 29201,
    "imported": 6900,
-   "feed": 30334,
+   "feed": 30734,
    "chat": 96,
    "comment": 21,
    "page": 46,
@@ -84,9 +84,9 @@
    "edit": 1
   },
   "by_hierarchy": {
-   "dk": 25000,
-   "alt": 5179,
-   "unseenet": 1227,
+   "dk": 25332,
+   "alt": 5245,
+   "unseenet": 1250,
    "demo": 54,
    "docs": 10,
    "matrix": 5,
@@ -94,8 +94,8 @@
   }
  },
  "keys": {
-  "active_7": 34,
-  "active_30": 37,
+  "active_7": 36,
+  "active_30": 39,
   "active_90": 49,
   "profiles": 43,
   "inboxes": 57,
@@ -111,9 +111,14 @@
  },
  "releases": {
   "dev": {
-   "version": "0.7.2.dev58",
-   "date": "2026-12-30",
+   "version": "0.7.2.dev123",
+   "date": "2027-01-01",
    "signed_by": "release key"
+  },
+  "stable": {
+   "version": "0.7.1",
+   "date": "2026-12-31",
+   "signed_by": "project key"
   }
  },
  "node_list": {
@@ -149,7 +154,7 @@
     90
    ]
   },
-  "on_stable": 0
+  "on_stable": 4
  },
  "entrances": {
   "listed": 2,
@@ -393,7 +398,7 @@
   }
  },
  "canary": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "posted": 4,
   "everywhere": 4
  },
@@ -1168,11 +1173,20 @@
   {
    "date": "2026-12-31",
    "categories": {
-    "feed": 231,
-    "system": 5,
-    "post": 19
+    "feed": 379,
+    "system": 12,
+    "post": 21
    },
-   "keys": 20
+   "keys": 25
+  },
+  {
+   "date": "2027-01-01",
+   "categories": {
+    "feed": 252,
+    "system": 7,
+    "post": 20
+   },
+   "keys": 16
   }
  ]
 }
